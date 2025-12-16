@@ -8,7 +8,7 @@ public class TestLogin {
     public static void main(String[] args) {
         UtilisateurDAO dao = new UtilisateurDAO();
 
-        String email = "admin@mail.com";   // adapte à ce que tu as en BD
+        String email = "admin@mail.com";   // adapte à ce que on a  en BD
         String password = "12345";
 
         try {
